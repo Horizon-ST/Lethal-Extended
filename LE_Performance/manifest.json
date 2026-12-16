@@ -1,0 +1,17 @@
+{
+    "name": "Lethal_Extended_Performance",
+    "version_number": "1.0.4",
+    "website_url": "",
+    "description": "Performance mods for Lethal Extended",
+    "dependencies": [
+        "mrov-LightsOut-0.2.1",
+        "mattymatty-AsyncLoggers-2.2.4",
+        "DiFFoZ-BepInEx_Faster_Load_AssetBundles_Patcher-1.2.0",
+        "fumiko-CullFactory-2.1.0",
+        "DiFFoZ-LethalPerformance-1.5.3",
+        "Zaggy1024-PathfindingLagFix-2.4.2",
+        "MintyMods-HDLCPatch-1.4.1",
+        "Scoops-LethalSponge-1.4.3",
+        "4902-No_Console_Spam-1.8.1"
+    ]
+}

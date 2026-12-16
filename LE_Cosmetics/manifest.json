@@ -1,0 +1,9 @@
+{
+    "name": "Lethal_Extended_Cosmetics",
+    "version_number": "1.0.0",
+    "website_url": "",
+    "description": "Cosmetics for Lethal Extended",
+    "dependencies": [
+        "Hexa-Hexas_Cosmetics-0.0.2"
+    ]
+}

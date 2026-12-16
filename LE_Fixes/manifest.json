@@ -1,0 +1,25 @@
+{
+    "name": "Lethal_Extended_Fixes",
+    "version_number": "1.0.3",
+    "website_url": "",
+    "description": "Fixes for Lethal Extended",
+    "dependencies": [
+        "Dev1A3-LethalFixes-1.3.3",
+        "mrov-ApparatusFix-0.0.3",
+        "mattymatty-Matty_Fixes-1.1.41",
+        "ButteryStancakes-MeleeFixes-1.5.1",
+        "ButteryStancakes-BarberFixes-1.3.1",
+        "ButteryStancakes-JetpackFixes-1.6.4",
+        "ButteryStancakes-ButteryFixes-1.17.27",
+        "SpookyBuddy-SpikeTrapFixes-1.2.0",
+        "AudioKnight-StarlancerAIFix-3.13.2",
+        "Hardy-LCMaxSoundsFix-1.2.0",
+        "ButteryStancakes-EnemySoundFixes-1.9.23",
+        "VirusTLNR-MaskedInvisFix-0.0.3",
+        "ButteryStancakes-MaskFixes-1.6.3",
+        "Fandovec03-SpiderPositionFix-1.6.5",
+        "JacobG5-DestroyItemInSlotFix-1.0.0",
+        "347956-RoundManagerObjectReferenceFix-1.0.1",
+        "chuxiaaaa-ChuxiaFixes-1.0.7"
+    ]
+}

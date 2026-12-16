@@ -1,0 +1,12 @@
+{
+    "name": "Lethal_Extended_Costumes",
+    "version_number": "1.0.0",
+    "website_url": "",
+    "description": "Suits & Models for Lethal Extended",
+    "dependencies": [
+        "Pee_John_Labs-Lethal_Master_Chief-0.1.0",
+        "LSLS-Helldiver_Suit-1.0.2",
+        "Stoners-SpiderManSuitV2-1.2.0",
+        "PenguCC-Lethal_Extended_Suits-1.0.1"
+    ]
+}

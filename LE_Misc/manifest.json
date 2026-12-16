@@ -1,0 +1,10 @@
+{
+    "name": "Lethal_Extended_Misc",
+    "version_number": "1.0.0",
+    "website_url": "",
+    "description": "Miscellaneous mods for Lethal Extended",
+    "dependencies": [
+        "mrov-LethalRichPresence-0.5.9",
+        "Bertogim-LoadingScreen-1.1.4"
+    ]
+}

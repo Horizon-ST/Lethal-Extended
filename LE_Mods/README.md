@@ -1,0 +1,1 @@
+Mod dependencies for Lethal-Extended

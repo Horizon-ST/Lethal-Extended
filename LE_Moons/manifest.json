@@ -1,0 +1,11 @@
+{
+    "name": "Lethal_Extended_Moons",
+    "version_number": "1.0.3",
+    "website_url": "",
+    "description": "Moons for Lethal Extended",
+    "dependencies": [
+        "Tolian-13Kast-1.1.7",
+        "Magic_Wesley-Wesleys_Moons-7.0.18",
+        "RealeStudios-CastleGrounds-5.14.0"
+    ]
+}

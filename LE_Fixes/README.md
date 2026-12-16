@@ -1,0 +1,1 @@
+Bug fix mod dependencies for Lethal-Extended

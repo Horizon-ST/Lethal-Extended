@@ -1,0 +1,16 @@
+{
+    "name": "LethalExtendedModManager",
+    "version_number": "1.0.2",
+    "website_url": "",
+    "description": "A Lethal Company Modpack with loads of fun!",
+    "dependencies": [
+        "PenguCC-Lethal_Extended_Cosmetics-1.0.0",  
+        "PenguCC-Lethal_Extended_Misc-1.0.0",
+        "PenguCC-Lethal_Extended_Costumes-1.0.0",
+        "PenguCC-Lethal_Extended_Moons-1.0.2",  
+        "PenguCC-Lethal_Extended_Dependencies-1.0.3",
+        "PenguCC-Lethal_Extended_Performance-1.0.4",
+        "PenguCC-Lethal_Extended_Mods-1.0.3",
+        "PenguCC-Lethal_Extended_Fixes-1.0.3"
+    ]
+}
