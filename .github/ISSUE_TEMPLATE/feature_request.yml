@@ -1,0 +1,45 @@
+name: Feature request
+description: Suggest an improvement or new feature for Lethal Extended.
+title: "[Feature]: "
+body:
+  - type: markdown
+    attributes:
+      value: Check existing issues first to see whether this idea has already been suggested.
+  - type: dropdown
+    id: package
+    attributes:
+      label: Related package
+      options:
+        - LethalExtendedModManager
+        - LE_Cosmetics
+        - LE_Costumes
+        - LE_Dependencies
+        - LE_Fixes
+        - LE_Misc
+        - LE_Mods
+        - LE_Moons
+        - LE_Performance
+        - Not sure
+    validations:
+      required: true
+  - type: textarea
+    id: problem
+    attributes:
+      label: What problem would this solve?
+      description: Describe the situation or limitation behind your suggestion.
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: What would you like to happen?
+      description: Describe the feature or improvement you have in mind.
+    validations:
+      required: true
+  - type: textarea
+    id: context
+    attributes:
+      label: Additional context
+      description: Add examples, screenshots, or alternatives you have considered.
+    validations:
+      required: false

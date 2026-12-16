@@ -1,0 +1,54 @@
+name: Package or mod change
+description: Request adding, updating, or removing a mod or package.
+title: "[Package]: "
+body:
+  - type: markdown
+    attributes:
+      value: Use this form for changes to mods or packages included in Lethal Extended.
+  - type: dropdown
+    id: change
+    attributes:
+      label: Requested change
+      options:
+        - Add a mod or package
+        - Update a mod or package
+        - Remove a mod or package
+    validations:
+      required: true
+  - type: input
+    id: package-name
+    attributes:
+      label: Mod or package name
+    validations:
+      required: true
+  - type: input
+    id: link
+    attributes:
+      label: Thunderstore or project link
+      description: Link to the package page or its source project.
+    validations:
+      required: false
+  - type: dropdown
+    id: category
+    attributes:
+      label: Lethal Extended package category
+      options:
+        - Main package
+        - LE_Cosmetics
+        - LE_Costumes
+        - LE_Dependencies
+        - LE_Fixes
+        - LE_Misc
+        - LE_Mods
+        - LE_Moons
+        - LE_Performance
+        - Not sure
+    validations:
+      required: true
+  - type: textarea
+    id: reason
+    attributes:
+      label: Why should this change be made?
+      description: Include relevant compatibility details, dependencies, or known issues.
+    validations:
+      required: true

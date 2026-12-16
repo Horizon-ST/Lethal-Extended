@@ -1,0 +1,80 @@
+name: Bug report
+description: Report a problem with Lethal Extended or one of its packages.
+title: "[Bug]: "
+body:
+  - type: markdown
+    attributes:
+      value: Before submitting, check whether this issue has already been reported.
+  - type: dropdown
+    id: package
+    attributes:
+      label: Affected package
+      description: Choose the package most closely related to the problem.
+      options:
+        - LethalExtendedModManager
+        - LE_Cosmetics
+        - LE_Costumes
+        - LE_Dependencies
+        - LE_Fixes
+        - LE_Misc
+        - LE_Mods
+        - LE_Moons
+        - LE_Performance
+        - Not sure
+    validations:
+      required: true
+  - type: input
+    id: game-version
+    attributes:
+      label: Lethal Company version
+      placeholder: "e.g. 69"
+    validations:
+      required: true
+  - type: input
+    id: pack-version
+    attributes:
+      label: Lethal Extended version
+      description: Include the version of the pack or package you installed.
+    validations:
+      required: true
+  - type: dropdown
+    id: additional-mods
+    attributes:
+      label: Have you added any mods beyond the base Lethal Extended modpack?
+      options:
+        - "No, I use only the base modpack"
+        - "Yes, I added additional mods"
+        - Not sure
+    validations:
+      required: true
+  - type: textarea
+    id: additional-mod-list
+    attributes:
+      label: Additional mods
+      description: If you selected Yes, list the extra mods and their versions.
+    validations:
+      required: false
+  - type: textarea
+    id: problem
+    attributes:
+      label: What happened?
+      description: Describe the problem and what you expected to happen.
+    validations:
+      required: true
+  - type: textarea
+    id: reproduction
+    attributes:
+      label: Steps to reproduce
+      placeholder: |
+        1. Start the game with...
+        2. ...
+        3. Observe the problem
+    validations:
+      required: true
+  - type: textarea
+    id: logs
+    attributes:
+      label: Relevant logs or screenshots
+      description: Share relevant details. Remove personal information before posting.
+    validations:
+      required: false
