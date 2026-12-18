@@ -1,3 +1,19 @@
+## 1.0.4 - 12/18/2026
+
+**Summary**
+
+- Updated Mods
+
+<details>
+    <summary>In Depth</summary>
+
+- Added
+
+    - MissileTurretsFork (1.4.0)
+    - ShotgunFreedom (1.0.0)
+
+</details>
+
 ## 1.0.3 - 12/15/2026
 
 **Summary**

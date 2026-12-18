@@ -1,6 +1,6 @@
 {
     "name": "Lethal_Extended_Mods",
-    "version_number": "1.0.3",
+    "version_number": "1.0.4",
     "website_url": "",
     "description": "Primary Mods for Lethal Extended",
     "dependencies": [
@@ -107,6 +107,8 @@
         "Sparble-FacelessStalker-1.2.1",
         "debbicar-RuntimeIcons_BetterRotations-1.2.24",
         "Dev1A3-BetterVehicleControls-1.1.8",
-        "Zehs-ImmersiveEntrance-1.1.3"
+        "Zehs-ImmersiveEntrance-1.1.3",
+        "Nikki-MissileTurretsFork-1.4.0",
+        "stretchy0-ShotgunFreedom-1.0.0"
     ]
 }
